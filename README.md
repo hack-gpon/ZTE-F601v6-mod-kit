@@ -6,10 +6,10 @@
 |_| |_| \__,_| \___||_|\_\  \____||_|     \___/ |_| \_|
 ```
 
-# ZTE-F061v6 firmware mod kit
+# ZTE-F601v6 firmware mod kit
 
 > [!NOTE] 
-> This mod kit is for change software version and hardware version of ZTE-F061v6
+> This mod kit is for change software version and hardware version of ZTE-F601v6
 
 > [!IMPORTANT]  
 > This script is currently working only for ZTE F601v6 shipped with TIM (V6.0.10N40) or OpenFiber (V6.0.10P6N7) firmware
